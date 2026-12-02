@@ -145,9 +145,6 @@ function renderProjects(filter) {
         <button type="button" class="btn btn-secondary btn-sm" data-project-id="${project.id}">
           Architecture Details
         </button>
-        ${project.liveUrl
-          ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live System &nearr;</a>`
-          : `<a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub &nearr;</a>`
         }
       </div>
     </article>
