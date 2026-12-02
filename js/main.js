@@ -145,7 +145,6 @@ function renderProjects(filter) {
         <button type="button" class="btn btn-secondary btn-sm" data-project-id="${project.id}">
           Architecture Details
         </button>
-        }
       </div>
     </article>
   `).join("");
@@ -217,7 +216,6 @@ function openProjectModal(projectId) {
         ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Live Deployment &nearr;</a>`
         : ""
       }
-      <a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View GitHub Profile &nearr;</a>
     </div>
   `;
 
