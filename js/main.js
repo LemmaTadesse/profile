@@ -211,12 +211,6 @@ function openProjectModal(projectId) {
         ${project.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
       </div>
     </div>
-    <div class="project-actions">
-      ${project.liveUrl
-        ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Live Deployment &nearr;</a>`
-        : ""
-      }
-    </div>
   `;
 
   const modal = document.getElementById("project-modal");
