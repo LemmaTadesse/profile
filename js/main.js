@@ -14,9 +14,7 @@ const PROJECTS = [
     challenge: "Regional and Customer Service Center (CSC) teams lacked centralized, permission-scoped access to priority key customer account records across multiple regions.",
     architecture: "Built using Google Apps Script (HtmlService + google.script.run) backed by structured data stores, enforcing server-side role verification and dynamic cascading Region-to-CSC dropdowns.",
     outcome: "Eliminated unauthorized record edits while reducing customer lookup latency for regional supervisors and contact center agents.",
-    tags: ["Google Apps Script", "JavaScript", "RBAC Security", "HTML5/CSS3"],
-    liveUrl: null,
-    repoUrl: "https://github.com/LemmaTadesse"
+    tags: ["Google Apps Script", "JavaScript", "RBAC Security", "HTML5/CSS3"]
   },
   {
     id: "dispatcher-lan-app",
@@ -28,9 +26,7 @@ const PROJECTS = [
     challenge: "Contact center dispatchers needed instantaneous infrastructure lookups (Address and RSG codes) and repeat-caller history without relying on external internet bandwidth.",
     architecture: "Engineered in Python (Tkinter) interfacing with a shared XAMPP/MySQL LAN server. Features one-click ID copying, automated caller history lookup, an Admin CRUD panel, and PyInstaller single-binary packaging.",
     outcome: "Cut average call-handling and ticket-dispatch time while maintaining full operational continuity on the internal LAN.",
-    tags: ["Python", "Tkinter", "MySQL", "XAMPP", "PyInstaller"],
-    liveUrl: null,
-    repoUrl: "https://github.com/LemmaTadesse"
+    tags: ["Python", "Tkinter", "MySQL", "XAMPP", "PyInstaller"]
   },
   {
     id: "sla-deduplication-engine",
@@ -42,9 +38,7 @@ const PROJECTS = [
     challenge: "High-volume emergency ticket submissions produced duplicate records and obscured 24-hour late-response SLA breaches across operational reports.",
     architecture: "Implemented atomic script locking (LockService) and deterministic record hashing in Google Apps Script to detect duplicates in real time and flag overdue escalations.",
     outcome: "Cleaned 3,100+ legacy records and established accurate, auditable SLA compliance metrics for leadership.",
-    tags: ["Google Apps Script", "LockService", "ETL Pipeline", "SLA Analytics"],
-    liveUrl: null,
-    repoUrl: "https://github.com/LemmaTadesse"
+    tags: ["Google Apps Script", "LockService", "ETL Pipeline", "SLA Analytics"]
   },
   {
     id: "shift-scheduler-web",
@@ -57,8 +51,7 @@ const PROJECTS = [
     architecture: "Lightweight, zero-dependency static web architecture deployed via GitHub Pages with deterministic date-cycle calculation algorithms and mobile-first responsive UI.",
     outcome: "Actively used in production by contact center staff to verify live shift coverage across desktop and mobile devices.",
     tags: ["JavaScript (ES6+)", "HTML5", "CSS3", "GitHub Pages"],
-    liveUrl: "https://eeucc.github.io/shift/",
-    repoUrl: "https://github.com/LemmaTadesse"
+    liveUrl: "https://eeucc.github.io/shift/"
   },
   {
     id: "operations-master-dashboard",
@@ -70,9 +63,7 @@ const PROJECTS = [
     challenge: "Agents had to switch between disconnected forms and tracking sheets during peak call surges, increasing data entry errors.",
     architecture: "Designed a split-pane interface pairing validated intake forms with real-time queue visibility, keyboard shortcuts, and server-side validation.",
     outcome: "Streamlined agent intake workflows and improved structured data accuracy across daily shift handoffs.",
-    tags: ["Full-Stack JS", "Apps Script", "UI/UX Workflow", "Data Validation"],
-    liveUrl: null,
-    repoUrl: "https://github.com/LemmaTadesse"
+    tags: ["Full-Stack JS", "Apps Script", "UI/UX Workflow", "Data Validation"]
   },
   {
     id: "sap-self-service-tree",
@@ -84,9 +75,7 @@ const PROJECTS = [
     challenge: "Complex SAP service connection workflows required rapid status mapping for customer self-service channels and technical teams.",
     architecture: "Engineered structured lookup matrices (Master_SAP_Tree & Developer_Guide_Tree) paired with clear API/workflow documentation.",
     outcome: "Accelerated troubleshooting and standardized self-service status resolution across technical and support teams.",
-    tags: ["Systems Analysis", "SAP Workflow", "Technical Docs", "Data Modeling"],
-    liveUrl: null,
-    repoUrl: "https://github.com/LemmaTadesse"
+    tags: ["Systems Analysis", "SAP Workflow", "Technical Docs", "Data Modeling"]
   }
 ];
 
